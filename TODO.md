@@ -1,0 +1,19 @@
+- [x] Create package.json with dependencies and ES modules
+- [x] Create .env with sample DB variables
+- [x] Create config/db.js for DB connection
+- [x] Create controllers/studentController.js
+- [x] Create controllers/billController.js
+- [x] Create controllers/billIssuingController.js
+- [x] Create controllers/paymentController.js
+- [x] Create controllers/scoresController.js
+- [x] Create controllers/subjectController.js
+- [x] Create controllers/teacherController.js
+- [x] Create routes/studentRoutes.js
+- [x] Create routes/billRoutes.js
+- [x] Create routes/billIssuingRoutes.js
+- [x] Create routes/paymentRoutes.js
+- [x] Create routes/scoresRoutes.js
+- [x] Create routes/subjectRoutes.js
+- [x] Create routes/teacherRoutes.js
+- [x] Create app.js
+- [x] Create README.md with setup and SQL schema
